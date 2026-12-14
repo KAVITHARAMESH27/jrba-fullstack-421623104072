@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aadukalam Sports Arena | Court Booking</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="topbar"><a class="brand" href="/"><span class="brand-mark">A</span><span>AADUKALAM<span class="brand-sub">SPORTS ARENA · SALEM</span></span></a><span class="open-pill"><i></i> OPEN 6 AM – 10 PM</span></header>
+<main>
+<section class="hero"><div class="hero-copy"><p class="eyebrow">PLAY MORE. BOOK SMARTER.</p><h1>Your game.<br><em>Your time.</em></h1><p class="hero-text">Premium courts, effortless bookings. Pick your arena, choose your slot, and get ready to play.</p><div class="hero-meta"><span>✦ 5 ACTIVE COURTS</span><span>✦ INSTANT CONFIRMATION</span></div></div><div class="hero-art"><div class="orb orb-one"></div><div class="orb orb-two"></div><div class="court-lines"><span></span><span></span><span></span><b>PLAY</b></div><div class="hero-sticker">LET'S<br>GO!</div></div></section>
+<section class="stats"><div><strong>05</strong><span>ACTIVE COURTS</span></div><div><strong>06–22</strong><span>DAILY HOURS</span></div><div><strong>3</strong><span>SPORTS</span></div><div><strong>100%</strong><span>ONLINE BOOKING</span></div></section>
+<div class="content-grid">
+<section class="panel booking-panel">
+<div class="section-heading"><div><p class="eyebrow">RESERVE YOUR SPOT</p><h2>Book a court</h2></div><span class="step-tag">01 / BOOKING</span></div>
+<div class="fields">
+<label>Court<select id="court-select"><option>Loading courts…</option></select></label>
+<label>Play date<input id="date-input" type="date"></label>
+<label>Duration<select id="hours-select"><option value="1">1 hour</option><option value="2">2 hours</option><option value="3">3 hours</option></select></label>
+</div>
+<div class="slot-heading"><div><h3>Choose your start time</h3><p>Available slots are highlighted</p></div><div class="legend"><span><i class="available-dot"></i> Available</span><span><i class="booked-dot"></i> Booked</span></div></div>
+<div id="slots" class="slots"><p class="muted">Select a court and date to see availability.</p></div>
+<div id="quote" class="quote-box"><div><span class="quote-label">ESTIMATED TOTAL</span><strong>Choose a time slot</strong></div><span class="quote-note">Includes 18% GST</span></div>
+<button id="book-btn" class="primary-btn" disabled>Book selected slot <span>↗</span></button>
+<p id="message" class="message" role="status"></p>
+</section>
+<aside class="side-column">
+<section class="panel account-panel"><div class="section-heading"><div><p class="eyebrow">YOUR ACCOUNT</p><h2>Welcome in</h2></div><span class="account-icon">↗</span></div>
+<div id="user-info" class="user-info">Sign in to manage your bookings.</div>
+<div id="auth-area" class="auth-grid">
+<form id="login-form"><h3>Sign in</h3><label>Email<input id="login-email" type="email" required placeholder="you@example.com"></label><label>Password<input id="login-password" type="password" required placeholder="Your password"></label><button class="dark-btn" type="submit">Sign in</button><p class="form-hint">Demo: arun@example.com / Arun@2026</p></form>
+<div class="auth-divider"></div>
+<form id="register-form"><h3>Create account</h3><label>Your name<input id="reg-name" required minlength="2" maxlength="60" placeholder="Full name"></label><label>Email<input id="reg-email" type="email" required placeholder="you@example.com"></label><label>Password<input id="reg-password" type="password" required minlength="8" placeholder="8+ chars, include a number"></label><button class="outline-btn" type="submit">Create account</button></form>
+</div><button id="logout-btn" class="outline-btn hidden">Log out</button></section>
+<section class="panel bookings-panel"><div class="section-heading"><div><p class="eyebrow">UPCOMING & PAST</p><h2>My bookings</h2></div><span class="booking-count" id="booking-count">—</span></div><ul id="my-bookings" class="booking-list"><li class="empty-state">Sign in to see your bookings.</li></ul></section>
+</aside></div>
+<section class="bottom-note"><span class="note-icon">✳</span><div><strong>Good games start with a great plan.</strong><p>Choose any available hour between 6 AM and 10 PM. Evening peak rates apply from 6 PM.</p></div><span class="note-hours">SALEM, TN</span></section>
+</main>
+<footer><span>© 2026 AADUKALAM SPORTS ARENA</span><span>MADE FOR THE LOVE OF THE GAME.</span></footer>
+<script src="/static/quote.js"></script><script src="/static/app.js"></script>
+</body></html>
